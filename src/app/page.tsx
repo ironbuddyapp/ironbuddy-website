@@ -95,7 +95,7 @@ export default function Home() {
                   <p className="mt-4 text-sm leading-relaxed text-muted">{product.text}</p>
                   <p className="mt-4 text-sm text-white/80">
                     {product.live
-                      ? `Free ${siteConfig.freeTrialDays}-day trial, then a one-time purchase.${product.id === "workout" ? " iPhone app coming soon." : ""}`
+                      ? `Free ${siteConfig.freeTrialDays}-day trial, then a one-time purchase.`
                       : `Coming soon to Google Play. A one-time purchase after a free ${siteConfig.freeTrialDays}-day trial.`}
                   </p>
                   <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -104,6 +104,23 @@ export default function Home() {
                     </a>
                     {product.live ? (
                       <div className="flex items-start gap-3">
+                        {product.id === "workout" ? (
+                          <a
+                            href="https://apps.apple.com/app/id6827257978"
+                            rel="noopener noreferrer"
+                            className="inline-flex rounded-[10px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                          >
+                            <img
+                              src="/badges/app-store-badge.svg"
+                              alt={`Download ${product.name} on the App Store`}
+                              width={159}
+                              height={53}
+                              loading="lazy"
+                              decoding="async"
+                              className="h-10 w-auto"
+                            />
+                          </a>
+                        ) : null}
                         <a
                           href={product.playUrl}
                           rel="noopener noreferrer"
@@ -116,7 +133,7 @@ export default function Home() {
                             height={53}
                             loading="lazy"
                             decoding="async"
-                            className="h-12 w-auto"
+                            className={product.id === "workout" ? "h-10 w-auto" : "h-12 w-auto"}
                           />
                         </a>
                       </div>
