@@ -39,7 +39,7 @@ export const siteConfig = {
   githubUrl: "https://github.com/ironbuddyapp",
   instagramUrl: "https://www.instagram.com/ironbuddy_app/",
   tiktokUrl: "https://www.tiktok.com/@ironbuddyapp",
-  youtubeUrl: "https://www.youtube.com/@IronBuddyApp",
+  youtubeUrl: "https://www.youtube.com/@IronBuddyApps",
   contactEmail: "iron.buddy.app@gmail.com",
   ogImage: "/og.jpg",
   ogImageWidth: 1200,
