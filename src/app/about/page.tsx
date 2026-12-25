@@ -22,31 +22,47 @@ export default function AboutPage() {
         trail={crumbs}
         eyebrow="About"
         title="Small apps, made to be trusted"
-        lead="IronBuddy makes offline Android apps for people who train. We build them to do one job well, keep your data on your phone and charge once instead of every month."
+        lead="IronBuddy makes offline iPhone and Android apps for people who train. We build them to do one job well, keep your data on your phone and charge once instead of every month."
         updated={pages.about.modified}
       >
-        {siteConfig.workout.live ? (
-          <div>
+        <div>
+          {/* App Store first, then Google Play, both 40 px high (D-5325 state b). */}
+          <div className="flex flex-wrap items-start gap-3">
             <a
-              href={siteConfig.workout.playStoreLinkUrl}
+              href={siteConfig.workout.appStoreUrl}
               rel="noopener noreferrer"
-              className="inline-flex rounded-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              className="inline-flex rounded-[10px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               <img
-                src="/badges/google-play-badge.svg"
-                alt={`Get ${siteConfig.workout.name} on Google Play`}
-                width={180}
+                src="/badges/app-store-badge.svg"
+                alt={`Download ${siteConfig.workout.name} on the App Store`}
+                width={159}
                 height={53}
                 decoding="async"
-                className="h-12 w-auto"
+                className="h-10 w-auto"
               />
             </a>
-            <p className="mt-3 text-sm text-muted">
-              {siteConfig.workout.name}. Free {siteConfig.freeTrialDays}-day trial, then a one-time purchase. iPhone app
-              coming soon.
-            </p>
+            {siteConfig.workout.live ? (
+              <a
+                href={siteConfig.workout.playStoreLinkUrl}
+                rel="noopener noreferrer"
+                className="inline-flex rounded-[13px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                <img
+                  src="/badges/google-play-badge.svg"
+                  alt={`Get ${siteConfig.workout.name} on Google Play`}
+                  width={180}
+                  height={53}
+                  decoding="async"
+                  className="h-10 w-auto"
+                />
+              </a>
+            ) : null}
           </div>
-        ) : null}
+          <p className="mt-3 text-sm text-muted">
+            {siteConfig.workout.name}. Free {siteConfig.freeTrialDays}-day trial, then a one-time purchase.
+          </p>
+        </div>
       </PageHero>
       <Container>
         <div className="mx-auto max-w-3xl space-y-10 pb-20 text-base leading-relaxed text-white/80 [&_li]:max-w-[38rem] [&_p]:max-w-[38rem]">
