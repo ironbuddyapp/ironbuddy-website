@@ -11,15 +11,17 @@ export const siteConfig = {
   tagline: "Offline apps for people who train.",
   title: "IronBuddy: Offline Workout & Nutrition Tracker Apps",
   description:
-    "IronBuddy makes offline Android apps for people who train: a workout tracker and a nutrition tracker. No account, no ads, no subscription. Pay once.",
+    "IronBuddy makes offline apps for iPhone and Android for people who train: a workout tracker and a nutrition tracker. No account, no ads. Pay once.",
   /** The brand home page. The apps live on their own subdomains. */
   url: "https://ironbuddy.fit",
   locale: "en_US",
   workoutUrl: "https://workout.ironbuddy.fit",
   nutritionUrl: "https://nutrition.ironbuddy.fit",
   /**
-   * The workout tracker is live on Google Play. The nutrition tracker is not: set `live` to true the day its
-   * listing goes public (also in nutrition site's own site.ts), then its card shows the Google Play badge.
+   * `live` is the Google Play listing: the workout tracker is live there, the nutrition tracker not yet: set it to
+   * true the day its listing goes public (also in nutrition site's own site.ts), then its card shows the Google
+   * Play badge. Both apps are on the App Store (checked 2026-12-25, J-20261225-1): `appStoreUrl` is the canonical
+   * address each public App Store page gives.
    */
   workout: {
     name: "IronBuddy: Workout Tracker",
@@ -27,6 +29,7 @@ export const siteConfig = {
     playStoreUrl: `https://play.google.com/store/apps/details?id=${workoutPlayId}`,
     playStoreLinkUrl: `https://play.google.com/store/apps/details?id=${workoutPlayId}&referrer=${playReferrer("brand")}`,
     live: true as boolean,
+    appStoreUrl: "https://apps.apple.com/us/app/ironbuddy-workout-tracker/id6827257978",
   },
   nutrition: {
     name: "IronBuddy: Nutrition Tracker",
@@ -34,6 +37,7 @@ export const siteConfig = {
     playStoreUrl: `https://play.google.com/store/apps/details?id=${nutritionPlayId}`,
     playStoreLinkUrl: `https://play.google.com/store/apps/details?id=${nutritionPlayId}&referrer=${playReferrer("brand")}`,
     live: false as boolean,
+    appStoreUrl: "https://apps.apple.com/us/app/ironbuddy-nutrition-tracker/id6827691306",
   },
   playDeveloperUrl: "https://play.google.com/store/apps/developer?id=IronBuddy",
   githubUrl: "https://github.com/ironbuddyapp",
@@ -45,6 +49,6 @@ export const siteConfig = {
   ogImageWidth: 1200,
   ogImageHeight: 630,
   ogImageType: "image/jpeg",
-  ogImageAlt: "IronBuddy: Two apps. One brand. Built by lifters, for lifters. IronBuddy: Workout Tracker and IronBuddy: Nutrition Tracker for Android.",
+  ogImageAlt: "IronBuddy: Two apps. One brand. Built by lifters, for lifters. IronBuddy: Workout Tracker and IronBuddy: Nutrition Tracker for iPhone and Android.",
   freeTrialDays: 7,
 } as const;

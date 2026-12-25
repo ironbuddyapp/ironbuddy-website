@@ -29,7 +29,7 @@ const policies = [
     name: siteConfig.nutrition.name,
     href: `${siteConfig.nutritionUrl}/privacy/`,
     address: "nutrition.ironbuddy.fit/privacy",
-    text: "For the nutrition tracker on Android: meals, weight, food photos, the camera, on-device food recognition and purchases.",
+    text: "For the nutrition tracker on Android and iPhone: meals, weight, food photos, the camera, on-device food recognition and purchases.",
   },
 ] as const;
 

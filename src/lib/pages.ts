@@ -36,8 +36,8 @@ export const pages = {
     label: "Home",
     title: "IronBuddy: Offline Workout & Nutrition Tracker Apps",
     description:
-      "IronBuddy makes offline Android apps for people who train: a workout tracker and a nutrition tracker. No account, no ads, no subscription. Pay once.",
-    summary: "IronBuddy makes offline workout and nutrition tracker apps for Android.",
+      "IronBuddy makes offline apps for iPhone and Android for people who train: a workout tracker and a nutrition tracker. No account, no ads. Pay once.",
+    summary: "IronBuddy makes offline workout and nutrition tracker apps for iPhone and Android.",
     keywords: { main: "IronBuddy", supporting: ["IronBuddy: Workout Tracker", "IronBuddy: Nutrition Tracker"] },
     published: BRAND_LAUNCH,
     modified: OFFLINE_WORDING,
@@ -52,7 +52,7 @@ export const pages = {
     label: "About",
     title: "About – Offline Apps for People Who Train",
     description:
-      "Who makes IronBuddy and why: small offline Android apps for lifters with no account, no ads and no subscription. How we work and how to reach us.",
+      "Who makes IronBuddy and why: small offline iPhone and Android apps for lifters, no account, no ads and no subscription. How we work and how to reach us.",
     summary: "Who makes IronBuddy, what we believe and how we work.",
     keywords: null,
     published: BRAND_LAUNCH,

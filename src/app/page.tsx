@@ -41,7 +41,7 @@ export default function Home() {
                 IronBuddy apps work offline. No account. No ads. Pay once.
               </p>
               <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted sm:mt-5 sm:text-lg lg:mx-0">
-                IronBuddy makes small, honest Android apps for lifters: a workout tracker and a nutrition tracker. Your
+                IronBuddy makes small, honest iPhone and Android apps for lifters: a workout tracker and a nutrition tracker. Your
                 data stays on your phone, and nothing is rented to you by the month.
               </p>
               <div className="mt-7 flex flex-wrap items-center justify-center gap-3 sm:mt-9 lg:justify-start">
@@ -95,15 +95,31 @@ export default function Home() {
                   <p className="mt-4 text-sm leading-relaxed text-muted">{product.text}</p>
                   <p className="mt-4 text-sm text-white/80">
                     {product.live
-                      ? `Free ${siteConfig.freeTrialDays}-day trial, then a one-time purchase.${product.id === "workout" ? " iPhone app coming soon." : ""}`
-                      : `Coming soon to Google Play. A one-time purchase after a free ${siteConfig.freeTrialDays}-day trial.`}
+                      ? `Free ${siteConfig.freeTrialDays}-day trial, then a one-time purchase.`
+                      : `On the App Store. Coming soon to Google Play. A one-time purchase after a free ${siteConfig.freeTrialDays}-day trial.`}
                   </p>
                   <div className="mt-6 flex flex-wrap items-center gap-3">
                     <a href={product.url} className={product.accent === "nutrition" ? buttonNutrition : buttonPrimary}>
                       Explore the app
                     </a>
-                    {product.live ? (
-                      <div className="flex items-start gap-3">
+                    {/* App Store first, then Google Play, both 40 px high (D-5325 state b). */}
+                    <div className="flex items-start gap-3">
+                      <a
+                        href={product.appStoreUrl}
+                        rel="noopener noreferrer"
+                        className="inline-flex rounded-[10px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                      >
+                        <img
+                          src="/badges/app-store-badge.svg"
+                          alt={`Download ${product.name} on the App Store`}
+                          width={159}
+                          height={53}
+                          loading="lazy"
+                          decoding="async"
+                          className="h-10 w-auto"
+                        />
+                      </a>
+                      {product.live ? (
                         <a
                           href={product.playUrl}
                           rel="noopener noreferrer"
@@ -116,11 +132,11 @@ export default function Home() {
                             height={53}
                             loading="lazy"
                             decoding="async"
-                            className="h-12 w-auto"
+                            className="h-10 w-auto"
                           />
                         </a>
-                      </div>
-                    ) : null}
+                      ) : null}
+                    </div>
                   </div>
                 </div>
                 <div className="mx-auto w-40 shrink-0 sm:mx-0 sm:w-44">
