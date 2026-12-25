@@ -36,7 +36,7 @@ export const siteConfig = {
     playStoreId: nutritionPlayId,
     playStoreUrl: `https://play.google.com/store/apps/details?id=${nutritionPlayId}`,
     playStoreLinkUrl: `https://play.google.com/store/apps/details?id=${nutritionPlayId}&referrer=${playReferrer("brand")}`,
-    live: false as boolean,
+    live: true as boolean,
     appStoreUrl: "https://apps.apple.com/us/app/ironbuddy-nutrition-tracker/id6827691306",
   },
   playDeveloperUrl: "https://play.google.com/store/apps/developer?id=IronBuddy",
